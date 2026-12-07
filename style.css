@@ -1,4 +1,9 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap");
+
+/* =====================================
+   IRA 연구소 / 기본 설정
+===================================== */
 
 :root {
   --bg: #071a2c;
@@ -22,8 +27,18 @@ body {
   margin: 0;
   color: var(--text);
   font-family: "Noto Sans KR", sans-serif;
-  background: radial-gradient(circle at 20% 10%, #194a70 0, transparent 35%),
-    linear-gradient(135deg, #071a2c, #102d49 55%, #0b2038);
+  background:
+    radial-gradient(
+      circle at 20% 10%,
+      #194a70 0,
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #071a2c,
+      #102d49 55%,
+      #0b2038
+    );
   min-height: 100vh;
 }
 
@@ -51,8 +66,15 @@ button {
   display: grid;
   place-items: center;
   padding: 24px;
-  background: radial-gradient(circle at center, #164a70, #051523 75%);
-  transition: transform 0.8s ease, opacity 0.8s ease;
+  background:
+    radial-gradient(
+      circle at center,
+      #164a70,
+      #051523 75%
+    );
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease;
 }
 
 #intro.intro-exit {
@@ -72,8 +94,6 @@ button {
   text-align: center;
   transform: rotate(-6deg);
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
-
-  /* 아래 두 줄 추가! */
   z-index: 10;
   pointer-events: none;
 }
@@ -100,9 +120,10 @@ button {
   min-height: 470px;
   padding: 72px 42px;
   border: 1px solid rgba(109, 227, 255, 0.6);
-  border-radius: 12px;
+  border-radius: 0;
   background: rgba(6, 25, 45, 0.83);
-  box-shadow: 0 0 45px rgba(20, 145, 220, 0.15),
+  box-shadow:
+    0 0 45px rgba(20, 145, 220, 0.15),
     inset 0 0 50px rgba(30, 120, 180, 0.08);
   backdrop-filter: blur(16px);
   overflow: hidden;
@@ -113,12 +134,13 @@ button {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent 4px,
-    rgba(109, 227, 255, 0.018) 5px
-  );
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 4px,
+      rgba(109, 227, 255, 0.018) 5px
+    );
 }
 
 .terminal-header,
@@ -171,7 +193,7 @@ button {
   margin-top: 24px;
   padding: 14px 25px;
   border: 1px solid var(--blue);
-  border-radius: 5px;
+  border-radius: 0;
   background: rgba(40, 140, 200, 0.18);
   color: var(--blue);
   transition: 0.25s;
@@ -224,7 +246,7 @@ button {
   min-width: 0;
   padding: 18px;
   border: 1px solid var(--border);
-  border-radius: 5px;
+  border-radius: 0;
   background: rgba(0, 10, 25, 0.6);
   color: white;
   outline: none;
@@ -252,7 +274,8 @@ button {
 
 #ira-logo h1 {
   font-size: clamp(35px, 7vw, 65px);
-  text-shadow: 0 0 25px rgba(109, 227, 255, 0.4);
+  text-shadow:
+    0 0 25px rgba(109, 227, 255, 0.4);
 }
 
 #ira-logo > p:not(.access-granted) {
@@ -317,7 +340,8 @@ button {
 .hero-section h1 {
   margin: 20px 0;
   font-size: clamp(40px, 7vw, 78px);
-  text-shadow: 0 0 25px rgba(109, 227, 255, 0.2);
+  text-shadow:
+    0 0 25px rgba(109, 227, 255, 0.2);
 }
 
 .hero-motto {
@@ -352,8 +376,11 @@ button {
   padding: 30px;
   background: rgba(34, 91, 132, 0.18);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 0;
   backdrop-filter: blur(10px);
+  box-shadow:
+    0 0 15px rgba(109, 227, 255, 0.09),
+    inset 0 0 14px rgba(109, 227, 255, 0.035);
 }
 
 .about-panel h3 {
@@ -368,6 +395,10 @@ button {
   font-size: 14px;
 }
 
+/* =====================================
+   연구 부서 / 자료실 카드
+===================================== */
+
 .department-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -379,16 +410,21 @@ button {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  min-height: 180px;
+  min-height: 145px;
   padding: 25px;
   overflow: hidden;
   text-align: left;
+
   border: 1px solid var(--border);
-  border-radius: 9px;
+  border-radius: 0;
   background: rgba(36, 100, 145, 0.2);
   color: white;
   backdrop-filter: blur(12px);
-  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+
+  transition:
+    transform 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s;
 }
 
 .wide-card::before {
@@ -396,12 +432,13 @@ button {
   position: absolute;
   inset: 0;
   transform: translateX(-110%) skewX(-20deg);
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(109, 227, 255, 0.12),
-    transparent
-  );
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(109, 227, 255, 0.12),
+      transparent
+    );
   transition: transform 0.6s;
 }
 
@@ -412,7 +449,9 @@ button {
 .wide-card:hover {
   transform: translateY(-4px);
   border-color: var(--blue);
-  box-shadow: 0 0 25px rgba(109, 227, 255, 0.12);
+  box-shadow:
+    0 0 20px rgba(109, 227, 255, 0.22),
+    inset 0 0 12px rgba(109, 227, 255, 0.05);
 }
 
 .card-index {
@@ -422,7 +461,7 @@ button {
 }
 
 .card-name {
-  margin-top: 22px;
+  margin-top: 12px;
   font-size: 24px;
   font-weight: 700;
 }
@@ -446,6 +485,10 @@ button {
   cursor: not-allowed;
 }
 
+/* =====================================
+   연구소 지도
+===================================== */
+
 .floor-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -458,9 +501,10 @@ button {
   justify-content: space-between;
   gap: 10px;
   padding: 25px;
+
   background: rgba(36, 100, 145, 0.2);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 0;
   color: white;
   font-size: 17px;
   text-align: left;
@@ -475,6 +519,8 @@ button {
 .floor-card:hover {
   background: rgba(55, 135, 185, 0.3);
   border-color: var(--blue);
+  box-shadow:
+    0 0 20px rgba(109, 227, 255, 0.22);
 }
 
 .site-footer {
@@ -514,7 +560,7 @@ button {
 .back-button {
   padding: 10px 16px;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   background: rgba(35, 115, 170, 0.2);
   color: var(--blue);
 }
@@ -553,69 +599,44 @@ button {
 }
 
 /* =====================================
-   오브젝트 헤드 / 총괄
+   상세 제목 / 담당자 표시
 ===================================== */
 
-.director-profile {
+#detail-title:has(.director-badge) {
   display: flex;
-  align-items: flex-start;
-  gap: 30px;
-  margin-top: 20px;
-}
-
-/* 총괄 이미지 삽입 전 빈 공간 */
-.director-photo {
-  display: flex;
-  justify-content: center;
+  flex-direction: row;
   align-items: center;
-  width: 38%;
-  min-height: 280px;
-  flex-shrink: 0;
-  border: 1px dashed rgba(109, 227, 255, 0.45);
-  border-radius: 8px;
-  background: rgba(8, 39, 68, 0.3);
-  color: #82b5d0;
-  font-size: 13px;
-  text-align: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 18px;
+  text-align: left;
 }
 
-.director-info {
-  flex: 1;
-  min-width: 0;
-}
+#detail-title .director-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-.director-info h3 {
-  margin: 0 0 20px;
-  color: #eafaff;
-  font-size: 32px;
-  text-shadow: 0 0 15px rgba(109, 227, 255, 0.3);
-}
+  margin: 0;
+  padding: 10px 18px;
 
-.director-info p {
-  margin: 8px 0;
-  color: #b7d9eb;
-  font-size: 14px;
-}
+  border: 1px solid #63ddff;
+  border-radius: 0;
+  background: rgba(13, 48, 77, 0.65);
 
-.director-info strong {
-  display: inline-block;
-  min-width: 55px;
-  color: var(--blue);
-}
+  color: #6de3ff;
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 700;
+  white-space: nowrap;
 
-.director-description {
-  margin-top: 25px;
-  padding-top: 20px;
-  border-top: 1px solid var(--border);
-}
-
-.director-description h4 {
-  color: var(--blue);
-  font-size: 15px;
+  box-shadow:
+    0 0 14px rgba(88, 223, 255, 0.2);
+  text-shadow:
+    0 0 8px rgba(88, 223, 255, 0.18);
 }
 
 /* =====================================
-   오브젝트 헤드 / 팀
+   오브젝트 헤드 / 팀 선택
 ===================================== */
 
 .object-team-grid {
@@ -629,12 +650,15 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   min-height: 80px;
   padding: 20px;
+
   background: rgba(35, 115, 170, 0.25);
   border: 1px solid rgba(109, 227, 255, 0.38);
-  border-radius: 8px;
+  border-radius: 0;
   color: #eafaff;
+
   font-size: 18px;
   font-weight: bold;
   transition: 0.25s;
@@ -648,7 +672,163 @@ button {
 .object-team-button:hover {
   background: rgba(68, 158, 208, 0.25);
   border-color: var(--blue);
-  box-shadow: 0 0 15px rgba(109, 227, 255, 0.2);
+  box-shadow:
+    0 0 20px rgba(109, 227, 255, 0.22),
+    inset 0 0 12px rgba(109, 227, 255, 0.05);
+}
+
+/* =====================================
+   A팀 / 관리 번호
+===================================== */
+
+.management-number {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  min-height: 55px;
+  padding: 16px 22px;
+
+  background: rgba(34, 91, 132, 0.18);
+  border: 1px solid var(--border);
+  border-radius: 0;
+
+  color: #c7e2f0;
+  font-size: clamp(15px, 2vw, 19px);
+}
+
+.management-label {
+  color: #6de3ff;
+  font-weight: 700;
+}
+
+/* =====================================
+   A번대 부제목
+===================================== */
+
+.a-section-heading {
+  margin-top: 12px;
+  margin-bottom: 4px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #6de3ff;
+}
+
+.a-section-heading h2 {
+  margin: 0;
+  color: #eafaff;
+  font-size: 24px;
+}
+
+/* =====================================
+   A팀 / 개체 기록 카드
+===================================== */
+
+.object-record-card {
+  width: 100%;
+  min-width: 0;
+  padding: 24px;
+
+  background: rgba(13, 45, 73, 0.78);
+  border: 1.5px solid #58dfff;
+  border-radius: 0;
+
+  box-shadow:
+    0 0 10px rgba(88, 223, 255, 0.25),
+    inset 0 0 12px rgba(88, 223, 255, 0.04);
+}
+
+/* 이미지 왼쪽 / 정보 오른쪽 */
+
+.object-record-body {
+  display: grid;
+  grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* 이미지 영역 */
+
+.object-record-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  width: 100%;
+  min-height: 300px;
+  padding: 12px;
+
+  border: 1px dashed rgba(109, 227, 255, 0.6);
+  border-radius: 0;
+  background: rgba(6, 25, 45, 0.6);
+
+  color: #91cde9;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+
+/* 오른쪽 개체 정보 */
+
+.object-record-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.object-record-heading {
+  padding-bottom: 12px;
+  margin-bottom: 6px;
+
+  border-bottom: 2px solid #58dfff;
+
+  color: #eafaff;
+  font-size: clamp(19px, 2.8vw, 28px);
+  font-weight: 800;
+}
+
+.object-info-line {
+  color: #c7e2f0;
+  font-size: clamp(16px, 2.2vw, 21px);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.object-info-line strong {
+  color: #6de3ff;
+  font-weight: 800;
+}
+
+/* 능력 설명 박스 */
+
+.object-ability-box {
+  margin-top: auto;
+  padding: 16px 18px;
+
+  border: 1px solid rgba(109, 227, 255, 0.6);
+  border-radius: 0;
+  background: rgba(5, 24, 42, 0.7);
+
+  box-shadow:
+    0 0 10px rgba(88, 223, 255, 0.1);
+}
+
+.ability-title {
+  display: block;
+  margin-bottom: 8px;
+
+  color: #6de3ff;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.ability-text {
+  color: #eafaff;
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
 }
 
 /* =====================================
@@ -660,18 +840,25 @@ button {
   top: 28px;
   left: 50%;
   z-index: 2000;
+
   display: flex;
   align-items: center;
   gap: 12px;
+
   width: max-content;
   max-width: calc(100% - 30px);
   padding: 16px 24px;
+
   background: rgba(42, 11, 14, 0.45);
   border: 1px solid rgba(255, 45, 45, 0.65);
-  border-radius: 7px;
+  border-radius: 0;
+
   color: #ff2020;
   backdrop-filter: blur(12px);
-  box-shadow: 0 0 25px rgba(255, 0, 0, 0.12);
+
+  box-shadow:
+    0 0 25px rgba(255, 0, 0, 0.12);
+
   opacity: 0;
   pointer-events: none;
   transform: translateX(-50%) translateY(-20px);
@@ -687,22 +874,26 @@ button {
 }
 
 @keyframes errorShake {
-  0%,
-  100% {
+  0%, 100% {
     transform: translateX(-50%);
   }
+
   15% {
     transform: translateX(calc(-50% - 8px));
   }
+
   30% {
     transform: translateX(calc(-50% + 8px));
   }
+
   45% {
     transform: translateX(calc(-50% - 5px));
   }
+
   60% {
     transform: translateX(calc(-50% + 5px));
   }
+
   80% {
     transform: translateX(-50%);
   }
@@ -713,6 +904,7 @@ button {
 ===================================== */
 
 @media (max-width: 650px) {
+
   .terminal-screen {
     min-height: 440px;
     padding: 70px 22px;
@@ -739,16 +931,8 @@ button {
   }
 
   .floor-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .director-profile {
-    flex-direction: column;
-  }
-
-  .director-photo {
-    width: 100%;
-    max-width: 300px;
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
   }
 
   .glass-panel,
@@ -759,21 +943,67 @@ button {
   .detail-header > span {
     font-size: 9px;
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+  .detail-container {
+    padding: 35px 12px 80px;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+  #detail-title:has(.director-badge) {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .object-record-card {
+    padding: 12px;
+  }
+
+  /* 모바일에서도 이미지/정보 두 칸 유지 */
+  .object-record-body {
+    grid-template-columns:
+      minmax(0, 32%) minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .object-record-image {
+    min-height: 230px;
+    padding: 6px;
+    font-size: 11px;
+  }
+
+  .object-record-info {
+    gap: 8px;
+  }
+
+  .object-record-heading {
+    font-size: 17px;
+    padding-bottom: 8px;
+  }
+
+  .object-info-line {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .object-ability-box {
+    padding: 10px;
+  }
+
+  .ability-title {
+    font-size: 16px;
+  }
+
+  .ability-text {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .a-section-heading h2 {
+    font-size: 22px;
   }
 }
+
 @media (max-width: 500px) {
+
   #password-form {
     flex-direction: column;
   }
@@ -785,5 +1015,720 @@ button {
 
   #password-form button {
     width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 베가스 프로필 이미지 */
+
+.object-profile-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* 개체 기록 카드 16:9 */
+.object-record-card {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: 0;
+  border-radius: 0;
+}
+
+/* 내용이 많은 모바일 화면에서는 잘림 방지 */
+@media (max-width: 650px) {
+  .object-record-card {
+    aspect-ratio: auto;
+  }
+}
+/* ================================
+   경비팀 전용 스타일
+================================ */
+
+/* A1팀 제목 */
+.guard-section-heading {
+  margin-top: 28px;
+  margin-bottom: 22px;
+}
+
+.guard-section-heading h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #eaf8ff;
+  letter-spacing: 0.03em;
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #63e3ff;
+  text-shadow: 0 0 10px rgba(99, 227, 255, 0.18);
+}
+
+/* 프로필 카드 */
+.guard-profile-card {
+  width: 100%;
+  border: 2px solid #49d9ff;
+  background: rgba(11, 46, 78, 0.95);
+  box-shadow:
+    0 0 14px rgba(73, 217, 255, 0.22),
+    inset 0 0 18px rgba(73, 217, 255, 0.05);
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+/* 좌우 배치 */
+.guard-profile-body {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* 사진칸 4:3 */
+.guard-profile-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 2px dashed rgba(99, 227, 255, 0.55);
+  background: rgba(0, 24, 46, 0.55);
+  color: #8fdfff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* 오른쪽 정보 */
+.guard-profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 직급 */
+.guard-profile-rank {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #eefcff;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #63e3ff;
+  margin-bottom: 6px;
+  text-shadow: 0 0 8px rgba(99, 227, 255, 0.18);
+}
+
+/* 기본 정보줄 */
+.guard-info-line {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: #e6f7ff;
+}
+
+.guard-info-line strong {
+  color: #66e3ff;
+  margin-right: 8px;
+}
+
+/* 담당 박스 */
+.guard-role-box {
+  margin-top: 10px;
+  border: 2px solid rgba(86, 220, 255, 0.65);
+  background: rgba(0, 28, 52, 0.72);
+  padding: 18px;
+}
+
+.guard-role-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #63e3ff;
+  margin-bottom: 10px;
+}
+
+.guard-role-text {
+  font-size: 1.18rem;
+  line-height: 1.6;
+  color: #eefbff;
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+  .guard-profile-body {
+    grid-template-columns: 1fr;
+  }
+
+  .guard-profile-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .guard-profile-rank {
+    font-size: 1.7rem;
+  }
+
+  .guard-info-line {
+    font-size: 1.12rem;
+  }
+
+  .guard-role-title {
+    font-size: 1.2rem;
+  }
+
+  .guard-role-text {
+    font-size: 1.05rem;
+  }
+}
+
+/* =====================================
+   경비팀 A1팀 / 인원 명단
+===================================== */
+
+/* 세 개의 박스를 세로로 배치 */
+.guard-member-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+/* 개별 인원 박스 */
+.guard-member-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+
+  width: 100%;
+  padding: 18px 24px;
+
+  background: rgba(22, 59, 89, 0.65);
+  border: 1px solid rgba(109, 227, 255, 0.45);
+  border-radius: 0;
+
+  box-shadow: 0 0 10px rgba(109, 227, 255, 0.08);
+}
+
+/* 직급 */
+.guard-member-box strong {
+  flex-shrink: 0;
+  min-width: 75px;
+
+  color: #6de3ff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+/* 이름 */
+.guard-member-box span {
+  color: #eafaff;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* 모바일 */
+@media (max-width: 650px) {
+  .guard-member-box {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .guard-member-box strong {
+    min-width: 56px;
+    font-size: 15px;
+  }
+
+  .guard-member-box span {
+    font-size: 15px;
+  }
+}
+
+/* 경비팀 A1 / A2 / A3 소제목 */
+
+.guard-section-heading {
+  width: 100%;
+  margin-top: 30px;
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #6de3ff;
+}
+
+.guard-section-heading h2 {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border-bottom: none;
+  font-size: 26px;
+  color: #eafaff;
+}
+
+/* =====================================
+   연구원 기록 / 부서 선택
+===================================== */
+
+.researcher-department-section {
+  margin-top: 35px;
+}
+
+.researcher-section-heading {
+  margin-bottom: 24px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #6de3ff;
+}
+
+.researcher-section-heading h2 {
+  margin: 0;
+  font-size: 26px;
+  color: #eafaff;
+}
+
+.researcher-section-heading p {
+  margin: 7px 0 0;
+  font-size: 12px;
+  color: #91cde9;
+  letter-spacing: 2px;
+}
+
+.researcher-department-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.researcher-department-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+
+  width: 100%;
+  min-height: 130px;
+  padding: 22px 26px;
+
+  text-align: left;
+  color: #eafaff;
+  background: rgba(22, 59, 89, 0.65);
+  border: 1px solid rgba(109, 227, 255, 0.45);
+  border-radius: 0;
+
+  transition: 0.25s;
+}
+
+.researcher-department-card:hover {
+  border-color: #6de3ff;
+  box-shadow: 0 0 18px rgba(109, 227, 255, 0.2);
+}
+
+.researcher-card-index {
+  color: #6de3ff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.researcher-department-card strong {
+  font-size: 22px;
+  color: #eafaff;
+}
+
+.researcher-card-en {
+  font-size: 12px;
+  color: #91cde9;
+}
+
+.researcher-card-arrow {
+  position: absolute;
+  right: 22px;
+  bottom: 20px;
+  color: #6de3ff;
+  font-size: 24px;
+}
+
+.researcher-department-card.locked {
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+@media (max-width: 650px) {
+  .researcher-department-card {
+    min-height: 115px;
+    padding: 18px;
+  }
+
+  .researcher-department-card strong {
+    font-size: 19px;
+  }
+}
+/* =========================
+   연구원 기록 상세
+========================= */
+
+.researcher-record-card {
+  margin-bottom: 28px;
+}
+
+.researcher-record-image {
+  min-height: 470px;
+}
+
+.research-member-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 22px 0 34px;
+}
+
+.research-member-box {
+  border: 2px solid rgba(99, 225, 255, 0.45);
+  background: rgba(11, 44, 76, 0.78);
+  padding: 18px 20px;
+  box-shadow: 0 0 18px rgba(77, 220, 255, 0.10);
+}
+
+.research-member-box strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #ecfbff;
+}
+
+.research-member-box span {
+  display: block;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #cfefff;
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+  .researcher-record-image {
+    min-height: 300px;
+  }
+
+  .research-member-box {
+    padding: 16px;
+  }
+
+  .research-member-box strong {
+    font-size: 22px;
+  }
+
+  .research-member-box span {
+    font-size: 17px;
+  }
+}
+
+/* =====================================
+   연구원 명단 / 경비팀과 동일한 디자인
+===================================== */
+
+/* 명단 전체 */
+.research-member-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 16px 0 30px;
+}
+
+/* 개별 명단 박스 */
+.research-member-box {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+
+  width: 100%;
+  min-height: 72px;
+  padding: 16px 24px;
+
+  background: rgba(22, 59, 89, 0.65);
+  border: 1px solid rgba(109, 227, 255, 0.45);
+  border-radius: 0;
+
+  box-shadow: 0 0 10px rgba(109, 227, 255, 0.08);
+}
+
+/* 왼쪽 직급 */
+.research-member-box strong {
+  display: block;
+  flex: 0 0 125px;
+
+  margin: 0;
+  color: #6de3ff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+/* 직급 뒤 콜론 */
+.research-member-box strong::after {
+  content: ":";
+}
+
+/* 오른쪽 이름 */
+.research-member-box span {
+  display: block;
+  flex: 1;
+  min-width: 0;
+
+  color: #eafaff;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* 모바일 */
+@media (max-width: 650px) {
+  .research-member-box {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .research-member-box strong {
+    flex: 0 0 85px;
+    font-size: 15px;
+  }
+
+  .research-member-box span {
+    font-size: 15px;
+  }
+}
+
+/* =====================================
+   연구원 명단 박스 높이 축소
+===================================== */
+
+.research-member-list {
+  gap: 10px !important;
+  margin: 12px 0 24px !important;
+}
+
+.research-member-box {
+  min-height: 0 !important;
+  height: auto !important;
+
+  padding: 10px 20px !important;
+
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+}
+
+/* 직급 글씨 */
+.research-member-box strong {
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* 이름 글씨 */
+.research-member-box span {
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* 모바일 */
+@media (max-width: 650px) {
+  .research-member-box {
+    padding: 9px 12px !important;
+  }
+}
+
+/* =====================================
+   IRA 연구소 / 약물 및 제품
+===================================== */
+
+/* 설명 박스 */
+.product-description-panel {
+  padding: 26px 30px;
+  background: rgba(22, 59, 89, 0.65);
+  border: 1px solid rgba(109, 227, 255, 0.45);
+  border-radius: 0;
+}
+
+.product-description-panel h2 {
+  margin: 0 0 20px;
+  color: #eafaff;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.product-description-panel p {
+  margin: 10px 0;
+  color: #c7e2f0;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* 물건 / 물약 소제목 */
+.product-section-heading {
+  margin-top: 30px;
+  padding-bottom: 14px;
+  border-bottom: 3px solid #6de3ff;
+}
+
+.product-section-heading h2 {
+  margin: 0;
+  color: #eafaff;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* 제품 카드 */
+.ira-product-card {
+  width: 100%;
+  padding: 26px;
+
+  background: rgba(11, 46, 78, 0.9);
+  border: 1.5px solid #56dfff;
+  border-radius: 0;
+
+  box-shadow:
+    0 0 15px rgba(86, 223, 255, 0.13),
+    inset 0 0 15px rgba(86, 223, 255, 0.035);
+}
+
+/* 제품 이름 + 등급 */
+.ira-product-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+
+  border-bottom: 2px solid #56dfff;
+}
+
+.ira-product-header h3 {
+  margin: 0;
+  color: #eafaff;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+/* 등급 표시 */
+.ira-product-grade {
+  padding: 7px 18px;
+  border: 1px solid #56dfff;
+  border-radius: 0;
+
+  background: rgba(16, 61, 96, 0.8);
+  color: #6de3ff;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+/* 능력 설명 */
+.ira-product-ability {
+  margin-bottom: 18px;
+}
+
+.ira-product-ability strong,
+.ira-product-side-effect strong {
+  display: block;
+  margin-bottom: 10px;
+
+  color: #6de3ff;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.ira-product-ability p,
+.ira-product-side-effect p {
+  margin: 0;
+  color: #eafaff;
+  font-size: 18px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* 부작용 박스 */
+.ira-product-side-effect {
+  padding: 18px 20px;
+
+  border: 1px solid rgba(109, 227, 255, 0.45);
+  border-radius: 0;
+  background: rgba(5, 24, 42, 0.7);
+}
+
+/* 모바일 */
+@media (max-width: 650px) {
+  .product-description-panel {
+    padding: 18px;
+  }
+
+  .product-description-panel h2 {
+    font-size: 21px;
+  }
+
+  .product-description-panel p {
+    font-size: 15px;
+  }
+
+  .product-section-heading h2 {
+    font-size: 24px;
+  }
+
+  .ira-product-card {
+    padding: 17px;
+  }
+
+  .ira-product-header h3 {
+    font-size: 21px;
+  }
+
+  .ira-product-grade {
+    font-size: 16px;
+    padding: 5px 12px;
+  }
+
+  .ira-product-ability strong,
+  .ira-product-side-effect strong {
+    font-size: 18px;
+  }
+
+  .ira-product-ability p,
+  .ira-product-side-effect p {
+    font-size: 15px;
+  }
+
+  .ira-product-side-effect {
+    padding: 13px;
+  }
+}
+
+/* 연구원 기록 이미지칸: 세로 3:4 비율 유지 (기존 min-height 재정의) */
+.researcher-record-card .researcher-record-image {
+  min-height: 0;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  align-self: start;
+}
+.researcher-record-card .researcher-record-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+@media (max-width: 768px) {
+  .researcher-record-card .researcher-record-image {
+    min-height: 0;
+    aspect-ratio: 3 / 4;
   }
 }
