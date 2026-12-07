@@ -107,17 +107,28 @@ function showNotice(message = "아직 준비되지 않았습니다.") {
 ===================================== */
 const iraImageMap = {
   "A002": "images/실험실에서 약을 건네는 의사.png",
+  "A295": "images/카지노 단독.png",
+  "A619": "images/황금 회중시계 머리의 신사-2 (1).png",
   "B774": "images/깃털 모자 쓴 사과 머리 수호자-3.png",
+  "C111": "images/핑크 음소거 헤드의 따뜻한 뜨개질-4 (1).png",
   "C321": "images/보랏빛 수정별, 운석의 밤-5.png",
-  "D469": "images/노란 오비의 하얀 구름 캐릭터-6.png",
+  "D469": "images/노란 우비의 하얀 구름 캐릭터-6.png",
+  "E229": "images/한옥의 부채 든 황흑 호랑나비-7.png",
   "F193": "images/데이지 단독.png",
+  "R": "images/푸른 액체를 든 기계손 연구원-7.png",
+  "이강원": "images/클립보드를 든 은빛 연구자-5.png",
+  "도현": "images/팔짱 낀 연구원 도현-6.png",
+  "서시우": "images/책상에 기대 앉은 금발 시우-3.png",
+  "알렉": "images/햇살 속 전술 남성의 경례-4.png",
   "박준호": "images/양손으로 머리를 묶는 박준호-1.png"
 };
 
 function iraProfileImage(key, name) {
   const file = iraImageMap[key];
   if (!file) return "이미지 삽입 예정";
-  const src = file.split("/").map(encodeURIComponent).join("/");
+  const src = file.split("/")
+    .map(segment => encodeURIComponent(segment.normalize("NFD")))
+    .join("/");
   // 이미지가 삭제되었거나 파일명이 다르면 '이미지 삽입 예정' 표시
   const img = document.createElement("img");
   img.src = src;
@@ -1474,6 +1485,8 @@ function createGuardProfileCard(data) {
       </div>
     </div>
   `;
+
+  fillIraImage(card.querySelector(".object-record-image"), data.name, data.name);
 
   return card;
 }
