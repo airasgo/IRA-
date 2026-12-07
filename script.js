@@ -414,6 +414,12 @@ if (page === "researchers") {
     </div>
   `;
 
+  fillIraImage(
+    directorCard.querySelector(".object-record-image"),
+    "도현",
+    "도현"
+  );
+
   detailBody.appendChild(directorCard);
 
 /* =====================================
