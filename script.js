@@ -102,6 +102,39 @@ function showNotice(message = "아직 준비되지 않았습니다.") {
 }
 
 /* =====================================
+   GitHub images 폴더 이미지 연결
+   파일명이 바뀌면 아래 경로를 수정해 주세요.
+===================================== */
+const iraImageMap = {
+  "A002": "images/실험실에서 약을 건네는 의사.png",
+  "B774": "images/깃털 모자 쓴 사과 머리 수호자-3.png",
+  "C321": "images/보랏빛 수정별, 운석의 밤-5.png",
+  "D469": "images/노란 오비의 하얀 구름 캐릭터-6.png",
+  "F193": "images/데이지 단독.png",
+  "박준호": "images/양손으로 머리를 묶는 박준호-1.png"
+};
+
+function iraProfileImage(key, name) {
+  const file = iraImageMap[key];
+  if (!file) return "이미지 삽입 예정";
+  const src = file.split("/").map(encodeURIComponent).join("/");
+  // 이미지가 삭제되었거나 파일명이 다르면 '이미지 삽입 예정' 표시
+  const img = document.createElement("img");
+  img.src = src;
+  img.alt = name;
+  img.className = "ira-profile-photo";
+  img.onerror = function () {
+    this.replaceWith(document.createTextNode("이미지 삽입 예정"));
+  };
+  return img;
+}
+
+function fillIraImage(container, key, name) {
+  const image = iraProfileImage(key, name);
+  container.replaceChildren(image);
+}
+
+/* =====================================
    인트로 타이핑
 ===================================== */
 
@@ -180,23 +213,13 @@ document.getElementById("password-form")
     }
   });
 
-
-/* 연구 시작하기 → 메인 홈페이지 */
-
 document.getElementById("start-button")
   .addEventListener("click", () => {
-
-    // 메인 홈페이지 표시
     mainSite.classList.remove("hidden");
     mainSite.style.display = "block";
-
-    // 인트로 화면 완전히 닫기
     intro.classList.add("hidden");
     intro.style.display = "none";
-
-    // 화면 맨 위로 이동
     window.scrollTo(0, 0);
-
   });
 
 /* =====================================
@@ -528,6 +551,7 @@ if (page === "researchers:object") {
       </div>
     `;
 
+    fillIraImage(card.querySelector(".researcher-record-image"), data.name, data.name);
     return card;
   }
 
@@ -1042,6 +1066,7 @@ function createObjectRecordCard(data) {
     </div>
   `;
 
+  fillIraImage(card.querySelector(".object-record-image"), data.id, data.name);
   return card;
 }
 
