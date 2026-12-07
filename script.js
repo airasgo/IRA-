@@ -180,15 +180,23 @@ document.getElementById("password-form")
     }
   });
 
+
+/* 연구 시작하기 → 메인 홈페이지 */
+
 document.getElementById("start-button")
-  .addEventListener("click", async () => {
+  .addEventListener("click", () => {
+
+    // 메인 홈페이지 표시
     mainSite.classList.remove("hidden");
-    intro.classList.add("intro-exit");
+    mainSite.style.display = "block";
 
-    await wait(800);
-
+    // 인트로 화면 완전히 닫기
     intro.classList.add("hidden");
+    intro.style.display = "none";
+
+    // 화면 맨 위로 이동
     window.scrollTo(0, 0);
+
   });
 
 /* =====================================
