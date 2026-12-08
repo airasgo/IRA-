@@ -769,6 +769,14 @@ button {
   font-size: 15px;
 }
 
+/* 오브젝트 헤드·경비팀 사진칸: 세로 3:4 */
+.object-record-card:not(.researcher-record-card) .object-record-image {
+  min-height: 0;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  align-self: start;
+}
+
 /* 오른쪽 개체 정보 */
 
 .object-record-info {
