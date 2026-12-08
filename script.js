@@ -119,6 +119,7 @@ const iraImageMap = {
   "이강원": "images/클립보드를 든 은빛 연구자-5.png",
   "도현": "images/팔짱 낀 연구원 도현-6.png",
   "서시우": "images/책상에 기대 앉은 금발 시우-3.png",
+  "박지현": "images/커피를 든 미소의 연구자-2.png",
   "알렉": "images/햇살 속 전술 남성의 경례-4.png",
   "박준호": "images/양손으로 머리를 묶는 박준호-1.png"
 };
