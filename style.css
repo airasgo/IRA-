@@ -993,16 +993,23 @@ button {
   }
 
   .object-ability-box {
-    padding: 10px;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: center;
+    column-gap: 10px;
+    margin-top: 2px;
+    padding: 8px 10px;
   }
 
   .ability-title {
     font-size: 16px;
+    margin: 0;
   }
 
   .ability-text {
+    min-width: 0;
     font-size: 13px;
-    line-height: 1.6;
+    line-height: 1.4;
   }
 
   .a-section-heading h2 {
