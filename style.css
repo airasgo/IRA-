@@ -965,48 +965,80 @@ button {
     padding: 12px;
   }
 
-  /* 모바일에서도 이미지/정보 두 칸 유지 */
+  /* 모바일: 사진·기본 정보는 좌우, 능력/담당은 카드 아래 전체 폭 */
   .object-record-body {
-    grid-template-columns:
-      minmax(0, 32%) minmax(0, 1fr);
-    gap: 12px;
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    grid-template-areas:
+      "photo heading"
+      "photo meta1"
+      "photo meta2"
+      "photo meta3"
+      "photo meta4"
+      "ability ability";
+    column-gap: 12px;
+    row-gap: 8px;
+    align-items: start;
   }
 
-  .object-record-image {
-    min-height: 230px;
+  .object-record-card:not(.researcher-record-card) .object-record-image {
+    grid-area: photo;
+    min-height: 0;
+    align-self: start;
     padding: 6px;
     font-size: 11px;
   }
 
-  .object-record-info {
-    gap: 8px;
+  .object-record-card:not(.researcher-record-card) .object-record-info {
+    display: contents;
   }
 
-  .object-record-heading {
+  .object-record-card:not(.researcher-record-card) .object-record-heading {
+    grid-area: heading;
     font-size: 17px;
     padding-bottom: 8px;
+    margin: 0;
   }
 
-  .object-info-line {
+  .object-record-card:not(.researcher-record-card) .object-info-line:nth-child(2) {
+    grid-area: meta1;
+  }
+
+  .object-record-card:not(.researcher-record-card) .object-info-line:nth-child(3) {
+    grid-area: meta2;
+  }
+
+  .object-record-card:not(.researcher-record-card) .object-info-line:nth-child(4) {
+    grid-area: meta3;
+  }
+
+  .object-record-card:not(.researcher-record-card) .object-info-line:nth-child(5) {
+    grid-area: meta4;
+  }
+
+  .object-record-card:not(.researcher-record-card) .object-ability-box {
+    grid-area: ability;
+  }
+
+  .object-record-card:not(.researcher-record-card) .object-info-line {
     font-size: 14px;
     line-height: 1.45;
   }
 
-  .object-ability-box {
+  .object-record-card:not(.researcher-record-card) .object-ability-box {
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
     align-items: center;
     column-gap: 10px;
-    margin-top: 2px;
+    margin-top: 0;
     padding: 8px 10px;
   }
 
-  .ability-title {
+  .object-record-card:not(.researcher-record-card) .ability-title {
     font-size: 16px;
     margin: 0;
   }
 
-  .ability-text {
+  .object-record-card:not(.researcher-record-card) .ability-text {
     min-width: 0;
     font-size: 13px;
     line-height: 1.4;
